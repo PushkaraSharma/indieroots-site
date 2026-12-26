@@ -5,7 +5,7 @@ Static GitHub Pages site for [https://indieroots.in/](https://indieroots.in/).
 IndieRoots builds simple apps for people who run things in India.
 
 - [RentVelo](https://rentvelo.indieroots.in/) — rent management for landlords
-- GymKarta — gym management for gym owners (store URLs in `js/config.js`)
+- [GymKarta](https://gymkarta.indieroots.in/) — gym management for gym owners
 
 ## Pages
 
@@ -23,18 +23,13 @@ python3 -m http.server 8780
 
 Open http://127.0.0.1:8780/
 
-## GymKarta store links
+## Editing notes
 
-Edit `js/config.js`:
-
-```js
-gymkarta: {
-  appStore: "https://apps.apple.com/...",
-  playStore: "https://play.google.com/store/apps/details?id=..."
-}
-```
-
-Drop a screenshot into `assets/` and point the GymKarta image on `/products/` at it when you have one.
+- Store links, page copy and JSON-LD are written directly in each page.
+- The Organization is always `https://indieroots.in/#org`, the same id the GymKarta site uses. Keep it.
+- GymKarta's Instagram and YouTube go in the GymKarta `sameAs`, not in the Organization.
+- Update `lastmod` in `sitemap.xml` when a page really changes.
+- Check new screenshots for real names, phone numbers and emails before adding them to `assets/`.
 
 ## Deploy
 

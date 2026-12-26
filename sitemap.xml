@@ -2,26 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://indieroots.in/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://indieroots.in/products/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://indieroots.in/about/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://indieroots.in/contact/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-26</lastmod>
   </url>
 </urlset>

@@ -1,23 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Page not found — IndieRoots</title>
+  <title>Page not found | IndieRoots</title>
   <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#FAF8F5" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/site.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
 </head>
 <body>
-  <main>
-    <div class="wrap" style="text-align:center">
-      <h1>That page is not here.</h1>
-      <p class="lede">Go back to IndieRoots.</p>
-      <div class="hero-actions">
-        <a class="btn btn-dark" href="/">Home</a>
-        <a class="btn btn-ghost" href="/products/">Products</a>
-      </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="nav-brand" href="/">IndieRoots</a>
+    <div class="nav-links">
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/" class="nav-cta">Contact</a>
+    </div>
+    <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/products/">Products</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+  </div>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="hero">
+        <h1>That page is not here.</h1>
+        <p class="lede">Try the home page, or go straight to <a href="/products/#rentvelo">RentVelo</a> or <a href="/products/#gymkarta">GymKarta</a>.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="/">Home</a>
+          <a class="btn btn-ghost" href="/products/">Products</a>
+        </div>
+      </section>
     </div>
   </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>© 2026 IndieRoots. India.</p>
+      <div class="footer-links">
+        <a href="/products/">Products</a>
+        <a href="https://rentvelo.indieroots.in/">RentVelo</a>
+        <a href="https://gymkarta.indieroots.in/">GymKarta</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+        <a href="mailto:indierootsapps@gmail.com">indierootsapps@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/site.js" defer></script>
 </body>
 </html>
